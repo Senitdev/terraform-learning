@@ -1,0 +1,4 @@
+Bonjour Terraform !
+Je commence ma formation infrastructure as Code.
+Mon premier projet Terraform fonctionne.Je tests les mise a jour si un
+changement est detecté

@@ -1,0 +1,7 @@
+PROJECT:rag-platform-developpement
+ENVIRONNEMENT :developpement
+REPLICAS:3
+SERVICES: 
+backend frontend postgres
+PORTS:
+{"backend":8080,"frontend":3000,"postgres":5432}
